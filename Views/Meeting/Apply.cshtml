@@ -1,0 +1,27 @@
+@model UserInfo
+@{
+    ViewBag.Title = "Toplantı katılım formu";
+}
+<h1 class="h4 text-center">Toplantı katılım formu</h1>
+<form method="post" action="/Meeting/Apply">
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label">İsim:</label>
+        <input asp-for="Name" class="form-control">
+    </div>
+     <div class="mb-3">
+        <label asp-for="Phone" class="form-label">Telefon Numarası:</label>
+        <input asp-for="Phone" class="form-control">
+    </div>
+     <div class="mb-3">
+        <label asp-for="Email" class="form-label">Email:</label>
+        <input asp-for="Email" class="form-control">
+    </div>
+     <div class="mb-3">
+        <label asp-for="WillAttend" class="form-label">Katılım Durumu:</label>
+        <select asp-for="WillAttend" class="form-select">
+            <option value="true">Evet,Katılıyorum</option>
+            <option value="false">Hayır,Katılmıyorum</option>
+        </select>
+    </div>
+    <button class="btn btn-primary" type="submit">Kaydet</button>
+</form>
